@@ -1,0 +1,58 @@
+Sistema de Préstamos Personales
+Descripción
+Aplicación desarrollada en C# para gestionar clientes, préstamos personales, cuotas, pagos y mora utilizando SQLite como base de datos.
+
+Funcionalidades
+Registro de clientes.
+Modificación de clientes.
+Búsqueda de clientes.
+Activación y desactivación de clientes.
+Otorgamiento de préstamos.
+Generación automática de cuotas.
+Registro de pagos.
+Cancelación de préstamos.
+Reporte de cartera.
+Persistencia de datos mediante SQLite.
+Tecnologías Utilizadas
+C#
+.NET
+Windows Forms
+SQLite
+Arquitectura
+El sistema está organizado en las siguientes capas:
+
+Presentación
+Servicios
+Dominio
+Persistencia
+Reglas de Negocio
+El cliente debe estar activo para recibir préstamos.
+Un cliente con préstamos en mora no puede obtener nuevos préstamos.
+La cuota mensual equivalente no puede superar el 40 % del ingreso mensual.
+Las cuotas vencidas reciben una mora del 5 %.
+No se permiten pagos mayores al saldo pendiente.
+No se puede cancelar un préstamo que tenga pagos registrados.
+Estructura del Proyecto
+PrestamosPersonales
+│
+├── Dominio
+├── Datos
+├── Servicios
+├── Program.cs
+└── prestamos.db
+Instalación
+Clonar el repositorio.
+git clone URL_DEL_REPOSITORIO
+Abrir la solución en Visual Studio.
+
+Restaurar dependencias.
+
+Ejecutar la aplicación.
+
+Integrantes
+Brian
+Rosa
+Giancarlo
+Randy Martínez
+Proyecto Académico
+Proyecto desarrollado para la asignatura Programación Orientada a Objetos.
